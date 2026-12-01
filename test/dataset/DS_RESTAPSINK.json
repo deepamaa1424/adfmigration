@@ -1,0 +1,20 @@
+{
+	"name": "DS_RESTAPSINK",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_RESTAPSINK",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileSystem": "restapioutput"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

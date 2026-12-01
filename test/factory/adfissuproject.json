@@ -1,0 +1,16 @@
+{
+	"name": "adfissuproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8ae5fb29-ebe1-4bbc-819a-a0f9ffe8be43",
+		"tenantId": "4cd73337-1990-4d2b-bd67-1eeed9c08462"
+	}
+}
