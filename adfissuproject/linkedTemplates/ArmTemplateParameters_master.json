@@ -1,0 +1,90 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfissuproject"
+		},
+		"DS_ADLS_accountKey": {
+			"value": ""
+		},
+		"DS_SQLDB_ADLS_password": {
+			"value": ""
+		},
+		"LSADLSCSV_accountKey": {
+			"value": ""
+		},
+		"LSADLSCSV1_accountKey": {
+			"value": ""
+		},
+		"LS_ADLS_accountKey": {
+			"value": ""
+		},
+		"LS_RESTAPSINK_accountKey": {
+			"value": ""
+		},
+		"LS_TRIGGER_accountKey": {
+			"value": ""
+		},
+		"LS_TRIGGERPAR_accountKey": {
+			"value": ""
+		},
+		"LS_TRI_PAR_accountKey": {
+			"value": ""
+		},
+		"SqlServer1_password": {
+			"value": ""
+		},
+		"DS_ADLS_properties_typeProperties_url": {
+			"value": "https://adlsissustorage.dfs.core.windows.net/"
+		},
+		"DS_SQLDB_ADLS_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"DS_SQLDB_ADLS_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"DS_SQLDB_ADLS_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"LSADLSCSV_properties_typeProperties_url": {
+			"value": "https://adlsdeeniscsvsinksto2.dfs.core.windows.net/"
+		},
+		"LSADLSCSV1_properties_typeProperties_url": {
+			"value": "https://adlsdeeniscsvsource1.dfs.core.windows.net/"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"value": "https://adlsissustorage.dfs.core.windows.net/"
+		},
+		"LS_RESTAPISOU_properties_typeProperties_url": {
+			"value": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_RESTAPSINK_properties_typeProperties_url": {
+			"value": "https://adlsissustorage.dfs.core.windows.net/"
+		},
+		"LS_TRIGGER_properties_typeProperties_url": {
+			"value": "https://adlssoutrigger.dfs.core.windows.net/"
+		},
+		"LS_TRIGGERPAR_properties_typeProperties_url": {
+			"value": "https://adlssinktrigger1.dfs.core.windows.net/"
+		},
+		"LS_TRI_PAR_properties_typeProperties_url": {
+			"value": "https://adlssinktrigger1.dfs.core.windows.net/"
+		},
+		"SqlServer1_properties_typeProperties_server": {
+			"value": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"SqlServer1_properties_typeProperties_database": {
+			"value": "AdventureWorks2025"
+		},
+		"SqlServer1_properties_typeProperties_userName": {
+			"value": "Saratd"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}

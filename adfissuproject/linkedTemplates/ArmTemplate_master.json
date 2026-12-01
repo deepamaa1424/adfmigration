@@ -1,0 +1,237 @@
+{
+	"$schema": "http://schema.management.azure.com/schemas/2015-01-01/deploymentTemplate.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"type": "string",
+			"metadata": "Data Factory name",
+			"defaultValue": "adfissuproject"
+		},
+		"DS_ADLS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'DS_ADLS'"
+		},
+		"DS_SQLDB_ADLS_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'DS_SQLDB_ADLS'"
+		},
+		"LSADLSCSV_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LSADLSCSV'"
+		},
+		"LSADLSCSV1_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LSADLSCSV1'"
+		},
+		"LS_ADLS_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_ADLS'"
+		},
+		"LS_RESTAPSINK_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_RESTAPSINK'"
+		},
+		"LS_TRIGGER_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_TRIGGER'"
+		},
+		"LS_TRIGGERPAR_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_TRIGGERPAR'"
+		},
+		"LS_TRI_PAR_accountKey": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accountKey' of 'LS_TRI_PAR'"
+		},
+		"SqlServer1_password": {
+			"type": "secureString",
+			"metadata": "Secure string for 'password' of 'SqlServer1'"
+		},
+		"DS_ADLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsissustorage.dfs.core.windows.net/"
+		},
+		"DS_SQLDB_ADLS_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"DS_SQLDB_ADLS_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"DS_SQLDB_ADLS_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"LSADLSCSV_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdeeniscsvsinksto2.dfs.core.windows.net/"
+		},
+		"LSADLSCSV1_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsdeeniscsvsource1.dfs.core.windows.net/"
+		},
+		"LS_ADLS_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsissustorage.dfs.core.windows.net/"
+		},
+		"LS_RESTAPISOU_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://retoolapi.dev/5yDVOt/data"
+		},
+		"LS_RESTAPSINK_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlsissustorage.dfs.core.windows.net/"
+		},
+		"LS_TRIGGER_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssoutrigger.dfs.core.windows.net/"
+		},
+		"LS_TRIGGERPAR_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssinktrigger1.dfs.core.windows.net/"
+		},
+		"LS_TRI_PAR_properties_typeProperties_url": {
+			"type": "string",
+			"defaultValue": "https://adlssinktrigger1.dfs.core.windows.net/"
+		},
+		"SqlServer1_properties_typeProperties_server": {
+			"type": "string",
+			"defaultValue": "DESKTOP-JQ0Q2PK\\SQLEXPRESS"
+		},
+		"SqlServer1_properties_typeProperties_database": {
+			"type": "string",
+			"defaultValue": "AdventureWorks2025"
+		},
+		"SqlServer1_properties_typeProperties_userName": {
+			"type": "string",
+			"defaultValue": "Saratd"
+		},
+		"containerUri": {
+			"type": "string",
+			"metadata": "URI to storage account containing linked ARM templates"
+		},
+		"containerSasToken": {
+			"type": "string",
+			"metadata": "Sas token to storage account containing linked ARM templates"
+		}
+	},
+	"variables": {
+		"factoryId": "[concat('Microsoft.DataFactory/factories/', parameters('factoryName'))]"
+	},
+	"resources": [
+		{
+			"name": "adfissuproject_ArmTemplate_0",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_0.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					},
+					"DS_ADLS_accountKey": {
+						"value": "[parameters('DS_ADLS_accountKey')]"
+					},
+					"LSADLSCSV_accountKey": {
+						"value": "[parameters('LSADLSCSV_accountKey')]"
+					},
+					"LSADLSCSV1_accountKey": {
+						"value": "[parameters('LSADLSCSV1_accountKey')]"
+					},
+					"LS_ADLS_accountKey": {
+						"value": "[parameters('LS_ADLS_accountKey')]"
+					},
+					"LS_RESTAPSINK_accountKey": {
+						"value": "[parameters('LS_RESTAPSINK_accountKey')]"
+					},
+					"LS_TRIGGER_accountKey": {
+						"value": "[parameters('LS_TRIGGER_accountKey')]"
+					},
+					"LS_TRIGGERPAR_accountKey": {
+						"value": "[parameters('LS_TRIGGERPAR_accountKey')]"
+					},
+					"LS_TRI_PAR_accountKey": {
+						"value": "[parameters('LS_TRI_PAR_accountKey')]"
+					},
+					"DS_SQLDB_ADLS_password": {
+						"value": "[parameters('DS_SQLDB_ADLS_password')]"
+					},
+					"SqlServer1_password": {
+						"value": "[parameters('SqlServer1_password')]"
+					},
+					"DS_ADLS_properties_typeProperties_url": {
+						"value": "[parameters('DS_ADLS_properties_typeProperties_url')]"
+					},
+					"LSADLSCSV_properties_typeProperties_url": {
+						"value": "[parameters('LSADLSCSV_properties_typeProperties_url')]"
+					},
+					"LSADLSCSV1_properties_typeProperties_url": {
+						"value": "[parameters('LSADLSCSV1_properties_typeProperties_url')]"
+					},
+					"LS_ADLS_properties_typeProperties_url": {
+						"value": "[parameters('LS_ADLS_properties_typeProperties_url')]"
+					},
+					"LS_RESTAPISOU_properties_typeProperties_url": {
+						"value": "[parameters('LS_RESTAPISOU_properties_typeProperties_url')]"
+					},
+					"LS_RESTAPSINK_properties_typeProperties_url": {
+						"value": "[parameters('LS_RESTAPSINK_properties_typeProperties_url')]"
+					},
+					"LS_TRIGGER_properties_typeProperties_url": {
+						"value": "[parameters('LS_TRIGGER_properties_typeProperties_url')]"
+					},
+					"LS_TRIGGERPAR_properties_typeProperties_url": {
+						"value": "[parameters('LS_TRIGGERPAR_properties_typeProperties_url')]"
+					},
+					"LS_TRI_PAR_properties_typeProperties_url": {
+						"value": "[parameters('LS_TRI_PAR_properties_typeProperties_url')]"
+					},
+					"DS_SQLDB_ADLS_properties_typeProperties_server": {
+						"value": "[parameters('DS_SQLDB_ADLS_properties_typeProperties_server')]"
+					},
+					"DS_SQLDB_ADLS_properties_typeProperties_database": {
+						"value": "[parameters('DS_SQLDB_ADLS_properties_typeProperties_database')]"
+					},
+					"DS_SQLDB_ADLS_properties_typeProperties_userName": {
+						"value": "[parameters('DS_SQLDB_ADLS_properties_typeProperties_userName')]"
+					},
+					"SqlServer1_properties_typeProperties_server": {
+						"value": "[parameters('SqlServer1_properties_typeProperties_server')]"
+					},
+					"SqlServer1_properties_typeProperties_database": {
+						"value": "[parameters('SqlServer1_properties_typeProperties_database')]"
+					},
+					"SqlServer1_properties_typeProperties_userName": {
+						"value": "[parameters('SqlServer1_properties_typeProperties_userName')]"
+					}
+				}
+			},
+			"dependsOn": []
+		},
+		{
+			"name": "adfissuproject_ArmTemplate_1",
+			"type": "Microsoft.Resources/deployments",
+			"apiVersion": "2024-03-01",
+			"properties": {
+				"mode": "incremental",
+				"templateLink": {
+					"uri": "[concat(parameters('containerUri'), '/ArmTemplate_1.json', parameters('containerSasToken'))]",
+					"contentVersion": "1.0.0.0"
+				},
+				"parameters": {
+					"factoryName": {
+						"value": "[parameters('factoryName')]"
+					}
+				}
+			},
+			"dependsOn": [
+				"[resourceId('Microsoft.Resources/deployments', 'adfissuproject_ArmTemplate_0')]"
+			]
+		}
+	]
+}
